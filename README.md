@@ -2,8 +2,6 @@
 
 Pipeline ETL completa que extrai dados de uma API de pizzas, transforma o JSON bruto em dados limpos e padronizados, e carrega numa base de dados SQLite.
 
-🔗 **Repositório:** [github.com/GuiAstolfi/etl-pizzas](https://github.com/GuiAstolfi/etl-pizzas)
-
 ---
 
 ## 📋 Sobre o Projeto
